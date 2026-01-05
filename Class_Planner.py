@@ -1,5 +1,5 @@
 '''
-Welcome to Class Planner - Kallyani Kamalalayam Kalesh, kkamalalayam@umass.edu, 35291011
+Welcome to Class Planner - Kallyani Kamalalayam Kalesh
 -----------------------------------------------------------------------------------------
 
 ============================================================================================================
@@ -255,4 +255,5 @@ if __name__ == "__main__":
         '''-------------------run test planner item-----------------------'''
         #umcomment line bellow to test_planner_item
         #test_planner_item()
+
         '''----------------------------------------------------------------'''
